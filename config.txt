@@ -1,0 +1,2 @@
+yassine.dao.DaoImpl
+yassine.metier.MetierImpl
